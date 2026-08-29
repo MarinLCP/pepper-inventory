@@ -1,0 +1,11 @@
+<h1>Pepper Inventory</h1>
+
+<% peppers.forEach(pepper => { %>
+  <p>
+    <%= pepper.name %> —
+    <%= pepper.inventory %> —
+    <%= pepper.category %>
+
+    <a href="/<%= pepper.id %>/update">Modifier</a>
+  </p>
+<% }) %>

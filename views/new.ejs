@@ -1,0 +1,24 @@
+<h1>Add a pepper</h1>
+
+<form action="/new" method="POST">
+  <label>
+    Name:
+    <input type="text" name="name">
+  </label>
+
+  <label>
+    Inventory:
+    <input type="number" name="inventory">
+  </label>
+
+  <label>
+    Category:
+    <select name="category_id">
+      <option value="1">Faible</option>
+      <option value="2">Moyen</option>
+      <option value="3">Fort</option>
+    </select>
+  </label>
+
+  <button type="submit">Add</button>
+</form>

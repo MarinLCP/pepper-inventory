@@ -1,0 +1,24 @@
+<h1>Update a pepper</h1>
+
+<form action="/<%= pepper.id %>/update" method="POST">
+  <label>
+    Name:
+    <input type="text" name="name" value="<%= pepper.name %>">
+  </label>
+
+  <label>
+    Inventory:
+    <input type="number" name="inventory" value="<%= pepper.inventory %>">
+  </label>
+
+  <label>
+    Category:
+    <select name="category_id">
+      <option value="1">Faible</option>
+      <option value="2">Moyen</option>
+      <option value="3">Fort</option>
+    </select>
+  </label>
+
+  <button type="submit">Update</button>
+</form>
